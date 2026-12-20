@@ -1,0 +1,22 @@
+/target
+# Debug captures (tickets in qa/tickets/ ARE tracked)
+/qa/screenshots
+/qa/crashes
+
+# macOS
+.DS_Store
+
+# Third-party assets: only files whose license allows redistribution are tracked
+# (CC BY, CC0, public domain, MIT). See README "Assets" and CREDITS.md.
+/assets/*
+!/assets/test/
+!/assets/fonts/
+!/assets/music/
+!/assets/enemies/
+/assets/enemies/*
+!/assets/enemies/gashadokuro.png
+!/assets/enemies/leonard.png
+!/assets/tiles/
+/assets/tiles/*
+!/assets/tiles/outdoors.png
+!/assets/tiles/azul_tiles.png

@@ -1,0 +1,14 @@
+[package]
+name = "turn-based"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+macroquad = { version = "0.4.16", features = ["audio"] }
+# Glyph metrics (ink bounds) for the glyph writing; same version macroquad uses.
+fontdue = "0.9"
+
+# quad-snd 0.2.8 with a fix for looped sounds (vendor/quad-snd, see
+# docs/spec/synth.md): upstream garbles the audio at every loop wrap.
+[patch.crates-io]
+quad-snd = { path = "vendor/quad-snd" }
